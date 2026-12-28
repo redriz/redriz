@@ -2,5 +2,6 @@
 
 I'm **Adonai Rodriguez** or _redriz_ if you prefer.
 
-- 📚 I’m currently learning Web Devlopment.
-
+- Node
+- Laravel
+- React
